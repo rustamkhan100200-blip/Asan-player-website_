@@ -1,0 +1,152 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-cinema-bg: #1C1A19;
+  --color-cinema-bg-alt: #221F1D;
+  --color-cinema-surface: #2C2926;
+  --color-cinema-surface-hover: #34302C;
+  --color-cinema-inset: #161413;
+  --color-cinema-border: #3E3934;
+  --color-cinema-primary: #D7A96B;
+  --color-cinema-primary-hover: #E4B97E;
+  --color-cinema-text: #F3EEE8;
+  --color-cinema-secondary: #B7ACA2;
+}
+
+@layer base {
+  /* Warm Cinema — Light Mode Palette */
+  :root {
+    --font-display: 'Outfit', 'Vazirmatn', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-sans: 'Plus Jakarta Sans', 'Vazirmatn', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+    --bg-canvas: #F6F1EA;
+    --bg-surface: #FFFFFF;
+    --bg-elevated: #EFE8DE;
+    --bg-header: rgba(246, 241, 234, 0.92);
+    --border-subtle: #DFD5C7;
+    --text-primary: #1C1A19;
+    --text-secondary: #5B524A;
+    --accent-gold: #A6722E;
+    --accent-gold-strong: #D7A96B;
+    --accent-gold-hover: #C89755;
+    --accent-gold-tint: rgba(166, 114, 46, 0.11);
+    --surface-shadow: 0 10px 30px -12px rgba(28, 26, 25, 0.08);
+
+    /* Legacy aliases kept in sync */
+    --cinema-bg: var(--bg-canvas);
+    --cinema-surface: var(--bg-surface);
+    --cinema-inset: var(--bg-elevated);
+    --cinema-border: var(--border-subtle);
+    --cinema-primary: var(--accent-gold);
+    --cinema-primary-hover: var(--accent-gold-hover);
+    --cinema-text: var(--text-primary);
+    --cinema-secondary: var(--text-secondary);
+    color-scheme: light;
+  }
+
+  /* Warm Cinema — Dark Mode Palette (#1C1A19 / #2C2926 / #D7A96B / #F3EEE8 / #B7ACA2) */
+  html.dark {
+    --bg-canvas: #1C1A19;
+    --bg-surface: #2C2926;
+    --bg-elevated: #23201E;
+    --bg-header: rgba(28, 26, 25, 0.92);
+    --border-subtle: #3E3934;
+    --text-primary: #F3EEE8;
+    --text-secondary: #B7ACA2;
+    --accent-gold: #D7A96B;
+    --accent-gold-strong: #D7A96B;
+    --accent-gold-hover: #E4B97E;
+    --accent-gold-tint: rgba(215, 169, 107, 0.14);
+    --surface-shadow: 0 18px 40px -16px rgba(0, 0, 0, 0.55);
+
+    --cinema-bg: var(--bg-canvas);
+    --cinema-surface: var(--bg-surface);
+    --cinema-inset: var(--bg-elevated);
+    --cinema-border: var(--border-subtle);
+    --cinema-primary: var(--accent-gold);
+    --cinema-primary-hover: var(--accent-gold-hover);
+    --cinema-text: var(--text-primary);
+    --cinema-secondary: var(--text-secondary);
+    color-scheme: dark;
+  }
+
+  html[dir="rtl"] {
+    --font-display: 'Vazirmatn', 'Outfit', sans-serif;
+    --font-sans: 'Vazirmatn', 'Plus Jakarta Sans', sans-serif;
+  }
+
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    -webkit-text-size-adjust: 100%;
+    transition: background-color 180ms ease, color 180ms ease;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+    margin: 0;
+    padding: 0;
+    min-height: 100dvh;
+    transition: background-color 180ms ease, color 180ms ease;
+  }
+
+  #root {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+    min-height: 100dvh;
+  }
+
+  h1, h2, h3, h4, h5, h6, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  img, svg, video, canvas {
+    max-width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-canvas);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-subtle);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-gold);
+}

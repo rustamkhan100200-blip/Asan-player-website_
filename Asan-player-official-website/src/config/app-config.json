@@ -1,0 +1,530 @@
+{
+  "app": {
+    "name": "Asan Player",
+    "packageId": "io.asanplayer.android",
+    "logoUrl": "/assets/aistudio/Glossy_Gold_Ribbon_Play_Icon_1a6b47a7.png",
+    "supportEmail": "asanplayer@gmail.com",
+    "supportWhatsapp": "93789534644",
+    "minAndroid": "Android 7.0 (API Level 24) or higher",
+    "targetAndroid": "Android 15 / 16 (API Level 36)",
+    "architectures": ["arm64-v8a", "armeabi-v7a", "x86_64"],
+    "headline": {
+      "en": "More Than a Media Player.",
+      "fa": "بیش از یک میدیا پلیر.",
+      "ps": "له یو میډیا پلییر څخه ډېر."
+    },
+    "tagline": {
+      "en": "Play. Translate. Learn. Create. Organize.",
+      "fa": "پخش کنید. ترجمه کنید. بیاموزید. بسازید. منظم کنید.",
+      "ps": "وغږوئ. وژباړئ. زده کړئ. جوړ کړئ. تنظیم کړئ."
+    },
+    "description": {
+      "en": "Asan Player unites hardware-accelerated Android video and music playback, AI subtitle translation for English, Dari, and Pashto, smart learning tools, local Media Studio utilities, and a PIN/biometric Private Vault inside one cohesive Warm Cinema experience.",
+      "fa": "آسان پلیر پخش ویدیو و موزیک با شتاب سخت‌افزاری، ترجمه هوشمند زیرنویس برای انگلیسی، دری و پشتو، ابزارهای هوشمند یادگیری، استودیوی رسانه و صندوق خصوصی را در یک تجربه سینمایی یکپارچه فراهم می‌کند.",
+      "ps": "اسان پلییر د هارډویر چټکتیا ویډیو او میوزیک پخش، د انګلیسي، دري او پښتو لپاره هوښیار فرعي سرلیک ژباړه، د زده‌کړې وسیلې، محلي میډیا سټوډیو او خصوصي خزانه په یوه ښکلي Warm Cinema تجربه کې راټولوي."
+    },
+    "announcement": {
+      "en": "",
+      "fa": "",
+      "ps": ""
+    },
+    "installNotes": {
+      "en": "Download the official Asan Player APK, enable \"Allow from this source\" when prompted by Android, tap Install, and grant Scoped Storage media access. Never uninstall Asan Player before updating—install new releases directly over your existing installation to preserve all notes, playlists, bookmarks, and settings.",
+      "fa": "فایل رسمی APK آسان پلیر را دانلود کنید، گزینه «اجازه از این منبع» را در اندروید فعال نمایید، روی نصب بزنید و دسترسی رسانه را تأیید کنید. برای آپدیت هرگز برنامه قبلی را حذف نکنید تا یادداشت‌ها، پلی‌لیست‌ها و تنظیمات شما حفظ شوند.",
+      "ps": "د اسان پلییر رسمي APK ډاونلوډ کړئ، په انډرایډ کې «له دې سرچینې اجازه ورکړئ» فعال کړئ، نصب ووهئ او محلي میډیا ته اجازه ورکړئ. د تازه کولو پر مهال پخوانی اپلیکیشن مه حذف کوئ ترڅو ستاسو ټول معلومات خوندي پاتې شي."
+    },
+    "privacyPolicy": {
+      "en": "Asan Player is built around local-first media playback. Local video playback, music playback, playlists, Scene Notebook, bookmarks, Media Studio trimming/extraction, and storage management run directly on your Android device without requiring an account. Optional AI subtitle generation and translation features require an active internet connection and send only the required audio/subtitle text to the configured backend service when explicitly invoked by the user. This official static website collects no personal data, cookies, or tracking analytics.",
+      "fa": "آسان پلیر با رویکرد اولویت محلی و حفظ حریم خصوصی ساخته شده است. پخش ویدیو و موزیک، دفترچه صحنه، بوکمارک‌ها، استودیوی رسانه و مدیریت فایل‌ها به صورت محلی و بدون نیاز به حساب کاربری کار می‌کنند. قابلیت‌های اختیاری تولید و ترجمه هوش مصنوعی زیرنویس تنها در صورت استفاده کاربر به اینترنت متصل می‌شوند. این وب‌سایت رسمی ایستا هیچ اطلاعات شخصی یا ردیابی کاربران را جمع‌آوری نمی‌کند.",
+      "ps": "اسان پلییر د محلي کارونې او محرمیت ساتنې پر بنسټ جوړ شوی دی. د ویډیو او میوزیک پخش، یادښتونه، بوکمارکونه، میډیا سټوډیو او د فایلونو مدیریت پرته له حساب څخه په محلي ډول کار کوي. د هوش مصنوعي فرعي سرلیک ژباړه یوازې هغه وخت انټرنیټ کاروي چې کارونکی یې فعال کړي. دا رسمي ویب‌سایټ هیڅ شخصي معلومات نه راټولوي."
+    },
+    "termsOfService": {
+      "en": "Asan Player is provided for personal, lawful playback and organization of media files you own or have permission to access. Official Android APK releases are distributed exclusively through this platform. When updating Asan Player, install directly over the existing signed build to preserve local databases. Do not redistribute modified or re-signed packages under the Asan Player name.",
+      "fa": "آسان پلیر برای پخش و مدیریت قانونی فایل‌های رسانه‌ای شخصی شما ارائه می‌شود. نسخه‌های رسمی APK اندروید تنها از طریق همین وب‌سایت منتشر می‌شوند. هنگام به‌روزرسانی، نسخه جدید را مستقیماً روی نسخه قبلی نصب کنید تا داده‌های محلی حفظ شوند.",
+      "ps": "اسان پلییر ستاسو د شخصي او قانوني میډیا فایلونو د پخش او تنظیم لپاره وړاندې کېږي. رسمي انډرایډ APK نسخې یوازې له همدې ویب‌سایټ څخه خپرېږي."
+    }
+  },
+  "releases": [
+    {
+      "id": 1,
+      "versionName": null,
+      "versionCode": null,
+      "releaseDate": null,
+      "apkFileName": "AsanPlayer.apk",
+      "apkSizeDisplay": "~21.4 MB",
+      "apkSha256": null,
+      "downloadUrl": "https://drive.google.com/uc?export=download&id=1OL0JXl4WIzzigDDqfVuTTwi-v69b87K2",
+      "minAndroidVersion": "Android 7.0 (API 24)",
+      "mandatory": false,
+      "releaseNotes": {
+        "en": "Official Android APK distribution featuring Media3 / ExoPlayer hardware-accelerated video playback, dedicated local music player with equalizer and LRC lyrics, Subtitle Studio with English/Dari/Pashto RTL support, Scene Notebook, local Media Studio tools, and Private Vault.",
+        "fa": "نسخه رسمی APK اندروید شامل موتور پخش ویدیو Media3 / ExoPlayer با شتاب سخت‌افزاری، پخش‌کننده موزیک با اکولایزر و متن LRC، استودیوی زیرنویس با پشتیبانی راست‌به‌چپ دری و پشتو، دفترچه صحنه، استودیوی رسانه و صندوق خصوصی.",
+        "ps": "د اسان پلییر رسمي انډرایډ APK خپرونه چې پکې Media3 / ExoPlayer ویډیو پخش، میوزیک پلییر له اکولایزر او LRC شعرونو سره، د فرعي سرلیک سټوډیو له دري او پښتو RTL ملاتړ سره، د صحنې کتابچه، میډیا سټوډیو او خصوصي خزانه شامل دي."
+      }
+    }
+  ],
+  "screenshots": [],
+  "features": [
+    {
+      "id": 1,
+      "slug": "media3-exoplayer-engine",
+      "category": "video",
+      "icon": "Film",
+      "availability": "offline",
+      "supportedVersion": "Current Android APK",
+      "isFeatured": true,
+      "sortOrder": 1,
+      "screenshotId": null,
+      "translations": {
+        "en": {
+          "title": "Media3 / ExoPlayer Hardware & Software Decoding",
+          "shortDescription": "Smooth local playback powered by AndroidX Media3 ExoPlayer with hardware acceleration and software fallback.",
+          "detailedExplanation": "Plays MKV, MP4, WebM, TS, and high-bitrate videos with GPU hardware decoding, automatic software fallback, frame-by-frame stepping, and aspect ratio controls (Fit, Fill, Crop, 16:9, 21:9).",
+          "requirementsNote": ""
+        },
+        "fa": {
+          "title": "موتور پخش Media3 / ExoPlayer با دیکود سخت‌افزاری",
+          "shortDescription": "پخش روان ویدیوهای محلی با شتاب‌دهی سخت‌افزاری و جایگزین نرم‌افزاری.",
+          "detailedExplanation": "فایل‌های MKV، MP4، WebM و TS را با دیکود سخت‌افزاری، کنترل نسبت تصویر، زوم دو انگشتی و پخش فریم‌به‌فریم بدون افت کیفیت اجرا می‌کند.",
+          "requirementsNote": ""
+        },
+        "ps": {
+          "title": "Media3 / ExoPlayer هارډویر او سافټویر ډیکوډینګ",
+          "shortDescription": "د هارډویر چټکتیا سره د محلي ویډیوګانو روان او لوړ کیفیت پخش.",
+          "detailedExplanation": "MKV، MP4، WebM او TS فایلونه په لوړ کیفیت، د انځور نسبت تنظیم، پینچ زوم او فریم په فریم کنټرول سره غږوي.",
+          "requirementsNote": ""
+        }
+      }
+    },
+    {
+      "id": 2,
+      "slug": "precision-touch-gestures",
+      "category": "video",
+      "icon": "Sliders",
+      "availability": "offline",
+      "supportedVersion": "Current Android APK",
+      "isFeatured": true,
+      "sortOrder": 2,
+      "screenshotId": null,
+      "translations": {
+        "en": {
+          "title": "Gesture Controls, Pinch-to-Zoom & Screen Lock",
+          "shortDescription": "Edge-to-edge swipe gestures for seeking, brightness, volume, pinch-to-zoom, rotation, and accidental-touch screen lock.",
+          "detailedExplanation": "Swipe horizontally anywhere to seek with keyframe precision, swipe left edge for brightness, right edge for volume, pinch to zoom/reposition video, toggle Night Mode, or lock screen controls during viewing.",
+          "requirementsNote": ""
+        },
+        "fa": {
+          "title": "ژست‌های لمسی، زوم و قفل صفحه نمایش",
+          "shortDescription": "کنترول سریع زمان ویدیو، روشنایی، صدا، چرخش صفحه و قفل لمس.",
+          "detailedExplanation": "با کشیدن انگشت روی صفحه زمان ویدیو را تنظیم کنید، از لبه چپ روشنایی و از لبه راست صدا را کنترل نمایید، زوم کنید یا صفحه را قفل نمایید.",
+          "requirementsNote": ""
+        },
+        "ps": {
+          "title": "لمسي اشارې، زوم او د سکرین قلف",
+          "shortDescription": "د روښانتیا، غږ، وخت مخکې وروسته کولو، زوم او سکرین قلف چټک کنټرول.",
+          "detailedExplanation": "په سکرین د ګوتې په کشولو وخت، روښانتیا او غږ تنظیم کړئ، ویډیو زوم کړئ او د ناڅاپي لمس مخنیوي لپاره سکرین قلف کړئ.",
+          "requirementsNote": ""
+        }
+      }
+    },
+    {
+      "id": 3,
+      "slug": "speed-pitch-loop-sleep",
+      "category": "video",
+      "icon": "Gauge",
+      "availability": "offline",
+      "supportedVersion": "Current Android APK",
+      "isFeatured": false,
+      "sortOrder": 3,
+      "screenshotId": null,
+      "translations": {
+        "en": {
+          "title": "Pitch-Preserving Speed, A-B Loop & Sleep Timer",
+          "shortDescription": "Adjust playback speed without voice distortion, repeat A-B segments, configure sleep timers, and capture screenshots.",
+          "detailedExplanation": "Includes customizable player toolbar, playback queue, auto-play next, shuffle & repeat, audio track selection, resume playback, continue watching, and automatic sleep timer.",
+          "requirementsNote": ""
+        },
+        "fa": {
+          "title": "کنترول سرعت بدون تغییر صدا، تکرار A-B و تایمر خواب",
+          "shortDescription": "تنظیم سرعت پخش با حفظ کیفیت صدا، حلقه تکرار A-B، صف پخش و تایمر خواب.",
+          "detailedExplanation": "دارای ادامه خودکار پخش، تکرار بخش دلخواه A-B، انتخاب ترک صوتی، اسکرین‌شات از صحنه، پخش خودکار ویدیوی بعدی و نوار ابزار قابل شخصی‌سازی.",
+          "requirementsNote": ""
+        },
+        "ps": {
+          "title": "د سرعت کنټرول، A-B تکرار او د خوب ټایمر",
+          "shortDescription": "د غږ کیفیت ساتلو سره د سرعت تنظیم، A-B تکرار، د خوب ټایمر او سکرین‌شاټ.",
+          "detailedExplanation": "په کې د ویډیو دوام، د غږ ټریک انتخاب، بلې ویډیو ته اتوماتیک تګ، او د تنظیم وړ کنټرول بار شامل دي.",
+          "requirementsNote": ""
+        }
+      }
+    },
+    {
+      "id": 4,
+      "slug": "background-pip-audio-only",
+      "category": "video",
+      "icon": "Radio",
+      "availability": "offline",
+      "supportedVersion": "Current Android APK",
+      "isFeatured": true,
+      "sortOrder": 4,
+      "screenshotId": null,
+      "translations": {
+        "en": {
+          "title": "Background Playback, Audio-Only Mode & PiP",
+          "shortDescription": "Keep listening with screen off via MediaSessionService or watch in floating Picture-in-Picture.",
+          "detailedExplanation": "Switch any video into Audio-Only mode to save battery during lectures and podcasts, with full lock-screen, notification, and Bluetooth headset controls.",
+          "requirementsNote": ""
+        },
+        "fa": {
+          "title": "پخش پس‌زمینه، حالت فقط صدا و تصویر در تصویر",
+          "shortDescription": "ادامه پخش ویدیو با صفحه خاموش یا به صورت پنجره شناور روی سایر برنامه‌ها.",
+          "detailedExplanation": "با حالت فقط صدا مصرف باتری را کاهش دهید و از طریق صفحه قفل و هدفون بلوتوث پخش را مدیریت کنید.",
+          "requirementsNote": ""
+        },
+        "ps": {
+          "title": "شالید پخش، یوازې غږ حالت او Picture-in-Picture",
+          "shortDescription": "په بند سکرین کې غږ واورئ یا ویډیو په کوچنۍ کړکۍ کې وګورئ.",
+          "detailedExplanation": "د یوازې غږ حالت بیټرۍ سپموي او د قلف سکرین او بلوتوث کنټرول بشپړ ملاتړ لري.",
+          "requirementsNote": ""
+        }
+      }
+    },
+    {
+      "id": 5,
+      "slug": "ai-subtitle-generation-translation",
+      "category": "ai",
+      "icon": "Languages",
+      "availability": "online_ai",
+      "supportedVersion": "Requires Internet & Backend AI Service",
+      "isFeatured": true,
+      "sortOrder": 5,
+      "screenshotId": null,
+      "translations": {
+        "en": {
+          "title": "AI Subtitle Generation & Multilingual Translation",
+          "shortDescription": "Generate subtitles progressively during playback and translate across English, Dari, and Pashto.",
+          "detailedExplanation": "Supports English ↔ Dari, English ↔ Pashto, and Dari ↔ Pashto subtitle translation workflows alongside automatic subtitle generation during video playback.",
+          "requirementsNote": "Requires an active internet connection and configured AI translation backend service."
+        },
+        "fa": {
+          "title": "تولید و ترجمه هوشمند زیرنویس (انگلیسی، دری، پشتو)",
+          "shortDescription": "تولید تدریجی زیرنویس هنگام پخش و ترجمه بین زبان‌های انگلیسی، دری و پشتو.",
+          "detailedExplanation": "ترجمه دوطرفه انگلیسی به دری، دری به انگلیسی، انگلیسی به پشتو، پشتو به انگلیسی و دری به پشتو را پشتیبانی می‌کند.",
+          "requirementsNote": "قابلیت‌های هوش مصنوعی نیازمند اتصال اینترنت و سرویس بک‌اند فعال هستند."
+        },
+        "ps": {
+          "title": "د هوش مصنوعي فرعي سرلیک جوړونه او ژباړه (انګلیسي، دري، پښتو)",
+          "shortDescription": "د پخش پر مهال اتوماتیک فرعي سرلیکونه او د انګلیسي، دري او پښتو ترمنځ ژباړه.",
+          "detailedExplanation": "انګلیسي ↔ دري، انګلیسي ↔ پښتو، او دري ↔ پښتو دوه اړخیزه ژباړه ملاتړ کوي.",
+          "requirementsNote": "د هوش مصنوعي ځانګړتیاوې انټرنیټ او فعال سرور ته اړتیا لري."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "slug": "subtitle-studio-rtl",
+      "category": "subtitles",
+      "icon": "Subtitles",
+      "availability": "offline",
+      "supportedVersion": "Current Android APK",
+      "isFeatured": true,
+      "sortOrder": 6,
+      "screenshotId": null,
+      "translations": {
+        "en": {
+          "title": "Subtitle Studio, Sync & Full RTL Typography",
+          "shortDescription": "Import/export SRT & VTT, create or edit subtitles manually, synchronize timing, and style RTL scripts cleanly.",
+          "detailedExplanation": "Full right-to-left rendering for Dari and Pashto, embedded subtitle track switching, adjustable font size, text/background colors, outlines, drop shadows, and draggable on-screen subtitle positioning.",
+          "requirementsNote": ""
+        },
+        "fa": {
+          "title": "استودیوی زیرنویس با موتور کامل راست‌به‌چپ (RTL)",
+          "shortDescription": "ورود و خروج SRT و VTT، ساخت و ویرایش دستی، همگام‌سازی زمان و نمایش دقیق دری و پشتو.",
+          "detailedExplanation": "امکان تغییر اندازه فونت، رنگ متن و پس‌زمینه، سایه، حاشیه و جابجایی موقعیت زیرنویس روی صفحه نمایش.",
+          "requirementsNote": ""
+        },
+        "ps": {
+          "title": "د فرعي سرلیکونو سټوډیو او بشپړ RTL ملاتړ",
+          "shortDescription": "د SRT او VTT واردول/صادرول، لاسي سمون، وخت برابرول او د پښتو/دري دقیق ښودل.",
+          "detailedExplanation": "د فونټ اندازه، رنګ، شالید، سیوری او پر سکرین د فرعي سرلیک ځای بدلول په بشپړه توګه تنظیمولی شئ.",
+          "requirementsNote": ""
+        }
+      }
+    },
+    {
+      "id": 7,
+      "slug": "music-player-equalizer-lrc",
+      "category": "music",
+      "icon": "Music2",
+      "availability": "offline",
+      "supportedVersion": "Current Android APK",
+      "isFeatured": true,
+      "sortOrder": 7,
+      "screenshotId": null,
+      "translations": {
+        "en": {
+          "title": "Local Music Player, Equalizer, Bass Boost & LRC Lyrics",
+          "shortDescription": "Dedicated local music library with playlists, queue, equalizer presets, Bass/Volume Boost, audio visualizer, and synchronized LRC lyrics.",
+          "detailedExplanation": "Features custom frequency band tuning, audio effects, music favorites, persistent mini player, background music playback, and native Android notification media controls.",
+          "requirementsNote": ""
+        },
+        "fa": {
+          "title": "پخش‌کننده حرفه‌ای موزیک، اکولایزر و متن همگام LRC",
+          "shortDescription": "کتابخانه موزیک محلی، پلی‌لیست، اکولایزر با باندهای دلخواه، تقویت بیس و صدا، ویژوالایزر و متن آهنگ.",
+          "detailedExplanation": "دارای مینی‌پلیر، علاقه‌مندی‌ها، صف پخش، پخش پس‌زمینه و کنترل کامل از نوار اعلان اندروید.",
+          "requirementsNote": ""
+        },
+        "ps": {
+          "title": "مسلکي میوزیک پلییر، اکولایزر او همغږي LRC شعرونه",
+          "shortDescription": "محلي میوزیک کتابتون، پلی‌لیسټونه، اکولایزر، باس او غږ پیاوړتیا، ویژوالایزر او د سندرو متن.",
+          "detailedExplanation": "مینی پلییر، د خوښې سندرې، شالید پخش او د انډرایډ نوټیفیکیشن بشپړ کنټرول لري.",
+          "requirementsNote": ""
+        }
+      }
+    },
+    {
+      "id": 8,
+      "slug": "scene-notebook-smart-timeline",
+      "category": "learning",
+      "icon": "BookOpen",
+      "availability": "offline",
+      "supportedVersion": "Current Android APK",
+      "isFeatured": true,
+      "sortOrder": 8,
+      "screenshotId": null,
+      "translations": {
+        "en": {
+          "title": "Scene Notebook, Smart Timeline & Learning Mode",
+          "shortDescription": "Take timestamped notes, pin chapter bookmarks, export TXT/JSON notes, loop A-B study segments, and search scenes offline.",
+          "detailedExplanation": "Combine Scene Notebook, Smart Timeline markers, saved Learning Mode A-B sessions with variable speed, and Local Scene Finder to search subtitles and notes and jump straight to matching moments.",
+          "requirementsNote": ""
+        },
+        "fa": {
+          "title": "دفترچه صحنه، تایم‌لاین هوشمند و حالت یادگیری",
+          "shortDescription": "یادداشت‌برداری با زمان دقیق، بوکمارک و فصل‌بندی، خروجی TXT و JSON، تکرار A-B و جستجوی آفلاین صحنه‌ها.",
+          "detailedExplanation": "برای دانشجویان و زبان‌آموزان: یادداشت‌ها و زیرنویس‌ها را به صورت آفلاین جستجو کنید و مستقیماً به همان لحظه از ویدیو بروید.",
+          "requirementsNote": ""
+        },
+        "ps": {
+          "title": "د صحنې کتابچه، هوښیار ټایم‌لاین او د زده‌کړې حالت",
+          "shortDescription": "د وخت له مخې یادښتونه، بوکمارکونه، TXT/JSON صادرات، A-B تکرار او آفلاین لټون.",
+          "detailedExplanation": "د زده‌کړې غونډې خوندي کړئ، فرعي سرلیکونه او یادښتونه آفلاین ولټوئ او مستقیم اړوندې صحنې ته لاړ شئ.",
+          "requirementsNote": ""
+        }
+      }
+    },
+    {
+      "id": 9,
+      "slug": "media-studio-trimmer-extractor",
+      "category": "media_studio",
+      "icon": "Scissors",
+      "availability": "offline",
+      "supportedVersion": "Current Android APK",
+      "isFeatured": true,
+      "sortOrder": 9,
+      "screenshotId": null,
+      "translations": {
+        "en": {
+          "title": "Media Studio: Video Trimmer & M4A Audio Extractor",
+          "shortDescription": "Extract M4A audio from videos and trim MP4 clips directly on your device with local processing.",
+          "detailedExplanation": "Process media locally without uploading personal files to any server—cut exact video segments into MP4 clips or convert lectures and music videos into M4A audio files.",
+          "requirementsNote": ""
+        },
+        "fa": {
+          "title": "استودیوی رسانه: برش ویدیو و استخراج صوت M4A",
+          "shortDescription": "تبدیل ویدیو به صوت M4A و برش دقیق کلیپ‌های MP4 به صورت کاملاً محلی روی گوشی.",
+          "detailedExplanation": "بدون نیاز به اینترنت یا آپلود فایل‌ها، بخش‌های دلخواه ویدیو را برش بزنید یا صدای آن را با فرمت M4A ذخیره کنید.",
+          "requirementsNote": ""
+        },
+        "ps": {
+          "title": "میډیا سټوډیو: د ویډیو پرې کول او M4A غږ استخراج",
+          "shortDescription": "له ویډیو څخه M4A غږ وباسئ او MP4 کلیپونه په خپله وسیله کې په محلي ډول پرې کړئ.",
+          "detailedExplanation": "د فایلونو له پورته کولو پرته، په بشپړ ډول آفلاین ویډیوګانې پرې کړئ یا یې غږ ذخیره کړئ.",
+          "requirementsNote": ""
+        }
+      }
+    },
+    {
+      "id": 10,
+      "slug": "private-vault-biometrics",
+      "category": "privacy",
+      "icon": "ShieldCheck",
+      "availability": "offline",
+      "supportedVersion": "Current Android APK",
+      "isFeatured": true,
+      "sortOrder": 10,
+      "screenshotId": null,
+      "translations": {
+        "en": {
+          "title": "Private Vault with PIN & Android Biometrics",
+          "shortDescription": "Hide personal videos inside a dedicated Private Vault protected by PIN, fingerprint, or compatible Android biometric authentication.",
+          "detailedExplanation": "Keep personal clips separate from your main media library with private in-app playback and biometric unlock. Note: uses access-controlled vault hiding rather than claiming disk-level file encryption.",
+          "requirementsNote": ""
+        },
+        "fa": {
+          "title": "صندوق خصوصی با رمز PIN و اثر انگشت",
+          "shortDescription": "مخفی کردن ویدیوهای شخصی در کتابخانه خصوصی با محافظت رمز عبور و احراز هویت بیومتریک اندروید.",
+          "detailedExplanation": "ویدیوهای خصوصی را از گالری عمومی جدا نگه دارید و مستقیماً در فضای محافظت‌شده با PIN یا اثر انگشت پخش کنید.",
+          "requirementsNote": ""
+        },
+        "ps": {
+          "title": "خصوصي خزانه د PIN او ګوتې نښې سره",
+          "shortDescription": "شخصي ویډیوګانې د PIN او انډرایډ بایومتریک قلف لاندې پټې او خوندي وساتئ.",
+          "detailedExplanation": "خصوصي ویډیوګانې له عمومي کتابتون څخه جلا کړئ او په خوندي ډول یې د اپلیکیشن دننه وګورئ.",
+          "requirementsNote": ""
+        }
+      }
+    },
+    {
+      "id": 11,
+      "slug": "smart-library-file-explorer",
+      "category": "file_management",
+      "icon": "FolderOpen",
+      "availability": "offline",
+      "supportedVersion": "Current Android APK",
+      "isFeatured": false,
+      "sortOrder": 11,
+      "screenshotId": null,
+      "translations": {
+        "en": {
+          "title": "Smart Media Library & Native File Explorer",
+          "shortDescription": "Automatic local media discovery, folder browsing, Grid/List views, video thumbnails, search, sorting, playlists with subfolders, and sharing.",
+          "detailedExplanation": "Browse internal storage and SD cards cleanly with continue-watching shelves, favorites, playback history, and instant file search.",
+          "requirementsNote": ""
+        },
+        "fa": {
+          "title": "کتابخانه هوشمند رسانه و مدیریت فایل‌ها",
+          "shortDescription": "شناسایی خودکار فایل‌های محلی، مرور پوشه‌ها، نمای شبکه‌ای و لیستی، جستجو، پلی‌لیست‌ها و تاریخچه پخش.",
+          "detailedExplanation": "دسترسی سریع به حافظه داخلی و کارت حافظه، علاقه‌مندی‌ها، زیرپوشه‌های پلی‌لیست و اشتراک‌گذاری فایل‌ها.",
+          "requirementsNote": ""
+        },
+        "ps": {
+          "title": "هوښیار میډیا کتابتون او د فایلونو مدیر",
+          "shortDescription": "د محلي فایلونو اتوماتیک موندنه، د فولډرونو کتنه، لټون، ترتیب، پلی‌لیسټونه او د پخش تاریخچه.",
+          "detailedExplanation": "د داخلي حافظې او SD کارت اسانه مدیریت د شبکې او لیست بڼو، خوښیو او دوام لیست سره.",
+          "requirementsNote": ""
+        }
+      }
+    },
+    {
+      "id": 12,
+      "slug": "inspector-duplicate-storage-backup",
+      "category": "file_management",
+      "icon": "HardDrive",
+      "availability": "offline",
+      "supportedVersion": "Current Android APK",
+      "isFeatured": false,
+      "sortOrder": 12,
+      "screenshotId": null,
+      "translations": {
+        "en": {
+          "title": "Media Inspector, SHA-256 Duplicate Finder & Storage Manager",
+          "shortDescription": "Inspect codecs, resolution, bitrate, and audio tracks; scan SHA-256 duplicates; manage large files, Recycle Bin, cache, and local backup/restore.",
+          "detailedExplanation": "Audit every media file’s technical metadata, free up storage by spotting exact SHA-256 duplicates or largest files, restore deleted items from Recycle Bin where supported, and back up local app data.",
+          "requirementsNote": ""
+        },
+        "fa": {
+          "title": "بازرس رسانه، یابنده فایل تکراری SHA-256 و مدیریت حافظه",
+          "shortDescription": "مشاهده کدک، رزولوشن و بیت‌ریت، شناسایی فایل‌های تکراری با SHA-256، سطل بازیافت و پشتیبان‌گیری محلی.",
+          "detailedExplanation": "حافظه گوشی را با یافتن فایل‌های حجیم و تکراری مدیریت کنید، کش را پاک‌سازی کنید و از تنظیمات و داده‌ها نسخه پشتیبان محلی بگیرید.",
+          "requirementsNote": ""
+        },
+        "ps": {
+          "title": "د میډیا پلټونکی، SHA-256 تکراري فایل موندونکی او د حافظې مدیریت",
+          "shortDescription": "کوډیک، ریزولوشن او بیټ‌ریټ وګورئ، تکراري فایلونه ومومئ، کثافاتو سطل او محلي بیک‌اپ مدیریت کړئ.",
+          "detailedExplanation": "ستر او تکراري فایلونه وپېژنئ، د اړتیا پر مهال حذف شوي فایلونه بېرته راوګرځوئ او محلي بیک‌اپ واخلئ.",
+          "requirementsNote": ""
+        }
+      }
+    },
+    {
+      "id": 13,
+      "slug": "warm-cinema-personalization",
+      "category": "personalization",
+      "icon": "Palette",
+      "availability": "offline",
+      "supportedVersion": "Current Android APK",
+      "isFeatured": false,
+      "sortOrder": 13,
+      "screenshotId": null,
+      "translations": {
+        "en": {
+          "title": "Warm Cinema Design, Themes & Persistent Preferences",
+          "shortDescription": "Dark, Light, and System themes with custom accent colors, customizable player controls, subtitle presets, and multilingual interface preferences.",
+          "detailedExplanation": "Every theme, accent color, toolbar layout, subtitle style, and language preference (English, Dari, Pashto) is persisted locally across sessions.",
+          "requirementsNote": ""
+        },
+        "fa": {
+          "title": "طراحی Warm Cinema، تم‌ها و شخصی‌سازی کامل",
+          "shortDescription": "تم تاریک، روشن و سیستمی، رنگ‌های تاکیدی دلخواه، تنظیم دکمه‌های پلیر و پشتیبانی از دری و پشتو.",
+          "detailedExplanation": "تمامی تنظیمات ظاهری، رنگ‌بندی، سبک زیرنویس و زبان برنامه به صورت دائمی روی دستگاه ذخیره می‌شوند.",
+          "requirementsNote": ""
+        },
+        "ps": {
+          "title": "Warm Cinema ډیزاین، تیمونه او شخصي تنظیمات",
+          "shortDescription": "تیاره، روښانه او سیسټم تیمونه، د خوښې رنګونه، د پلییر کنټرولونو تنظیم او د ژبې انتخاب.",
+          "detailedExplanation": "ټول ظاهري تنظیمات، فرعي سرلیک سټایل او د ژبې انتخابونه په محلي ډول خوندي پاتې کېږي.",
+          "requirementsNote": ""
+        }
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "id": 1,
+      "category": "download",
+      "question": {
+        "en": "Do I need to create an account or log in to download Asan Player?",
+        "fa": "آیا برای دانلود آسان پلیر نیاز به ثبت‌نام یا ورود به حساب است؟",
+        "ps": "آیا د اسان پلییر ډاونلوډ لپاره حساب یا ننوتلو ته اړتیا ده؟"
+      },
+      "answer": {
+        "en": "No. Public Android APK downloads on this website are direct and never require a website login or subscription.",
+        "fa": "خیر. دانلود نسخه اندروید از این وب‌سایت کاملاً مستقیم است و نیازی به ورود یا ثبت‌نام ندارد.",
+        "ps": "نه. له دې ویب‌سایټ څخه د انډرایډ APK ډاونلوډ مستقیم دی او هیڅ ننوتلو ته اړتیا نه لري."
+      }
+    },
+    {
+      "id": 2,
+      "category": "updates",
+      "question": {
+        "en": "Will updating Asan Player delete my playlists, scene notes, or Private Vault items?",
+        "fa": "آیا آپدیت کردن آسان پلیر باعث حذف پلی‌لیست‌ها، یادداشت‌ها یا فایل‌های صندوق خصوصی می‌شود؟",
+        "ps": "آیا د اسان پلییر تازه کول زما پلی‌لیسټونه، یادښتونه یا خصوصي فایلونه حذف کوي؟"
+      },
+      "answer": {
+        "en": "No. Always install the new official APK directly over your existing Asan Player installation without uninstalling. Matching application IDs, signing certificates, and non-destructive Room migrations preserve all local data.",
+        "fa": "خیر. هرگز نسخه قبلی را حذف نکنید و نسخه جدید رسمی را مستقیماً روی آن نصب کنید تا تمام پلی‌لیست‌ها، یادداشت‌ها، بوکمارک‌ها و تنظیمات شما کاملاً حفظ شوند.",
+        "ps": "نه. پخوانی اپلیکیشن مه حذف کوئ؛ نوی رسمي APK مستقیم پر پخوانۍ نسخه نصب کړئ ترڅو ټول یادښتونه، پلی‌لیسټونه او تنظیمات خوندي پاتې شي."
+      }
+    },
+    {
+      "id": 3,
+      "category": "ai",
+      "question": {
+        "en": "Which features work completely offline and which require an internet connection?",
+        "fa": "کدام قابلیت‌ها کاملاً آفلاین هستند و کدام‌ها نیاز به اینترنت دارند؟",
+        "ps": "کومې ځانګړتیاوې آفلاین کار کوي او کومې انټرنیټ ته اړتیا لري؟"
+      },
+      "answer": {
+        "en": "Video playback, music player, equalizer, Subtitle Studio (SRT/VTT/RTL), Scene Notebook, Smart Timeline, Learning Mode, Media Studio trimmer/extractor, Private Vault, and Storage Manager work 100% offline. Only AI automatic subtitle generation and AI translation (English, Dari, Pashto) require an internet connection and backend AI service.",
+        "fa": "پخش ویدیو و موزیک، اکولایزر، استودیوی زیرنویس، دفترچه صحنه، تایم‌لاین هوشمند، حالت یادگیری، استودیوی رسانه، صندوق خصوصی و مدیریت حافظه کاملاً آفلاین کار می‌کنند. فقط تولید خودکار و ترجمه هوش مصنوعی زیرنویس به اینترنت نیاز دارد.",
+        "ps": "د ویډیو او میوزیک پخش، اکولایزر، د فرعي سرلیک سټوډیو، یادښتونه، ټایم‌لاین، میډیا سټوډیو او خصوصي خزانه بشپړ آفلاین کار کوي. یوازې د هوش مصنوعي فرعي سرلیک جوړونه او ژباړه انټرنیټ ته اړتیا لري."
+      }
+    },
+    {
+      "id": 4,
+      "category": "install",
+      "question": {
+        "en": "Why does Android ask for \"Install unknown apps\" permission?",
+        "fa": "چرا اندروید اجازه «نصب برنامه‌های ناشناس» (Install unknown apps) می‌خواهد؟",
+        "ps": "ولې انډرایډ د «ناپېژندل شویو اپلیکیشنونو نصب» اجازه غواړي؟"
+      },
+      "answer": {
+        "en": "Because Asan Player is distributed directly from this official website as a standalone APK rather than through Google Play. Enabling \"Allow from this source\" for your browser is Android’s standard sideloading step.",
+        "fa": "زیرا آسان پلیر به صورت مستقیم از همین وب‌سایت رسمی به شکل فایل APK ارائه می‌شود. فعال کردن این گزینه در تنظیمات مرورگر روند استاندارد اندروید است.",
+        "ps": "ځکه چې اسان پلییر مستقیم له همدې رسمي ویب‌سایټ څخه د APK په بڼه وړاندې کېږي، نو دا د انډرایډ عادي امنیتي پړاو دی."
+      }
+    }
+  ]
+}

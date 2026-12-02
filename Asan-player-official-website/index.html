@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <script>
+      (function () {
+        try {
+          var desc = Object.getOwnPropertyDescriptor(window, 'fetch');
+          if (desc && desc.get && !desc.set && desc.configurable) {
+            Object.defineProperty(window, 'fetch', {
+              configurable: true,
+              enumerable: desc.enumerable,
+              get: desc.get,
+              set: function () {},
+            });
+          }
+        } catch (e) {}
+
+        window.addEventListener(
+          'error',
+          function (event) {
+            var src = (event && (event.filename || (event.error && event.error.stack))) || '';
+            if (typeof src === 'string' && (src.indexOf('chrome-extension://') !== -1 || src.indexOf('moz-extension://') !== -1)) {
+              event.preventDefault();
+              event.stopImmediatePropagation();
+            }
+          },
+          true
+        );
+        try {
+          var savedTheme = window.localStorage.getItem('asan_player_theme');
+          var isDark = savedTheme !== 'light';
+          document.documentElement.classList.toggle('dark', isDark);
+          document.documentElement.dataset.theme = isDark ? 'dark' : 'light';
+          var savedLocale = window.localStorage.getItem('asan_player_locale');
+          if (savedLocale === 'fa' || savedLocale === 'ps') {
+            document.documentElement.lang = savedLocale;
+            document.documentElement.dir = 'rtl';
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <title>Asan Player — More Than a Media Player. | Play. Translate. Learn. Create. Organize.</title>
+    <meta name="description" content="Official platform for Asan Player. More Than a Media Player — Play, Translate, Learn, Create, and Organize local video and music on Android with Warm Cinema design." />
+    <meta name="theme-color" content="#1C1A19" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Asan Player — More Than a Media Player." />
+    <meta property="og:description" content="Play. Translate. Learn. Create. Organize. Official Android APK download center, feature explorer, and release platform." />
+    <meta property="og:site_name" content="Asan Player" />
+    <meta property="og:image" content="/assets/aistudio/Glossy_Gold_Ribbon_Play_Icon_1a6b47a7.png" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Asan Player — More Than a Media Player." />
+    <meta name="twitter:description" content="Play. Translate. Learn. Create. Organize. Official Android media player." />
+    <meta name="twitter:image" content="/assets/aistudio/Glossy_Gold_Ribbon_Play_Icon_1a6b47a7.png" />
+
+    <!-- Google Fonts: Outfit + Plus Jakarta Sans + Vazirmatn (for crisp Dari & Pashto RTL) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- New Asan Player Glossy Gold Ribbon Play Logo -->
+    <link rel="icon" type="image/png" href="/assets/aistudio/Glossy_Gold_Ribbon_Play_Icon_1a6b47a7.png" />
+    <link rel="apple-touch-icon" href="/assets/aistudio/Glossy_Gold_Ribbon_Play_Icon_1a6b47a7.png" />
+  </head>
+  <body class="antialiased selection:bg-[#D7A96B]/30">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
